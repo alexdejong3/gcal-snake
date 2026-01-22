@@ -1,0 +1,18 @@
+.gcal-snake-snake {
+  background-color: #b7f7a6 !important;
+}
+
+.gcal-snake-apple {
+  background-color: #ff6b6b !important;
+}
+
+#gcal-snake-ui button {
+  margin: 2px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+#gcal-snake-ui select {
+  margin: 2px;
+  font-size: 12px;
+}
